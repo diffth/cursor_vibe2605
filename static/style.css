@@ -1,0 +1,308 @@
+/* ── DESIGN.md: Intellect Professional ──────────────────────
+   Color tokens
+   --color-bg:             #F4F4F4  (surface-alt)
+   --color-surface:        #ffffff  (Level-1 card)
+   --color-primary:        #334195  (primary-container / button)
+   --color-primary-dark:   #19287d  (brand header)
+   --color-on-primary:     #ffffff
+   --color-secondary:      #2a628f
+   --color-text:           #1b1c1c  (on-surface)
+   --color-text-muted:     #454651  (on-surface-variant)
+   --color-outline:        #767683
+   --color-outline-var:    #c6c5d3
+   --color-hover-chip:     #e6ebf1
+   --color-selected-chip:  #dce3f7  (light primary tint)
+   --color-success:        #2D8A5B
+   --color-error:          #C23934
+   --color-progress-track: #E6EBF1
+   ─────────────────────────────────────────────────────────── */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Public+Sans:wght@600;700&display=swap');
+
+:root {
+  --color-bg:            #F4F4F4;
+  --color-surface:       #ffffff;
+  --color-primary:       #334195;
+  --color-primary-dark:  #19287d;
+  --color-on-primary:    #ffffff;
+  --color-secondary:     #2a628f;
+  --color-text:          #1b1c1c;
+  --color-text-muted:    #454651;
+  --color-outline:       #767683;
+  --color-outline-var:   #c6c5d3;
+  --color-hover-chip:    #e6ebf1;
+  --color-selected-chip: #dce3f7;
+  --color-success:       #2D8A5B;
+  --color-error:         #C23934;
+  --color-progress-track:#E6EBF1;
+  --shadow-card:         0px 4px 12px rgba(0,0,0,0.05);
+  --radius-btn:          4px;
+  --radius-card:         8px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', 'Apple SD Gothic Neo', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  margin: 0;
+}
+
+/* ── Typography ── */
+h1, h2, h3, .brand-title {
+  font-family: 'Public Sans', 'Apple SD Gothic Neo', sans-serif;
+}
+
+/* ── Progress bar (viewport top) ── */
+.quiz-progress-bar-wrap {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: var(--color-progress-track);
+  z-index: 100;
+}
+.quiz-progress-bar-fill {
+  height: 100%;
+  background: var(--color-primary);
+  transition: width 0.3s ease;
+}
+
+/* ── Card ── */
+.ip-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  border: none;
+}
+
+/* ── Primary Button ── */
+.btn-ip-primary {
+  display: block;
+  width: 100%;
+  padding: 14px 24px;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border: none;
+  border-radius: var(--radius-btn);
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+.btn-ip-primary:hover { background: var(--color-primary-dark); color: var(--color-on-primary); }
+
+/* ── Outline Button ── */
+.btn-ip-outline {
+  display: block;
+  width: 100%;
+  padding: 12px 24px;
+  background: transparent;
+  color: var(--color-primary);
+  border: 1.5px solid var(--color-primary);
+  border-radius: var(--radius-btn);
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s;
+}
+.btn-ip-outline:hover { background: var(--color-hover-chip); color: var(--color-primary-dark); }
+
+/* ── Input ── */
+.ip-input {
+  display: block;
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--color-surface);
+  border: 1px solid rgba(51,51,51,0.15);
+  border-radius: var(--radius-btn);
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: var(--color-text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.ip-input:focus { border-color: var(--color-primary); box-shadow: 0 0 0 3px rgba(51,65,149,0.12); }
+.ip-input::placeholder { color: var(--color-outline); }
+
+.ip-label {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+/* ── Quiz Choice Chip ── */
+.choice-chip {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-outline-var);
+  border-radius: var(--radius-btn);
+  cursor: pointer;
+  transition: background 0.12s, border-color 0.12s;
+  margin-bottom: 8px;
+  user-select: none;
+}
+.choice-chip:hover { background: var(--color-hover-chip); }
+.choice-chip.selected {
+  border: 2px solid var(--color-primary);
+  background: var(--color-selected-chip);
+}
+.choice-chip input[type="radio"] { display: none; }
+.choice-letter {
+  flex-shrink: 0;
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  background: var(--color-hover-chip);
+  color: var(--color-primary);
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.12s, color 0.12s;
+}
+.choice-chip.selected .choice-letter {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+.choice-text {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--color-text);
+  padding-top: 2px;
+}
+
+/* ── Alert / Error ── */
+.ip-alert {
+  padding: 10px 14px;
+  border-radius: var(--radius-btn);
+  font-size: 14px;
+  line-height: 20px;
+  margin-bottom: 16px;
+}
+.ip-alert-error {
+  background: #fff0ef;
+  border: 1px solid #f5c6c4;
+  color: var(--color-error);
+}
+.ip-alert-warn {
+  background: #fff8ec;
+  border: 1px solid #fde68a;
+  color: #92400e;
+}
+
+/* ── Result card ── */
+.result-item {
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+.result-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.result-item-header.correct {
+  background: #edf7f2;
+  color: var(--color-success);
+  border-bottom: 1px solid #c3e6d4;
+}
+.result-item-header.wrong {
+  background: #fff0ef;
+  color: var(--color-error);
+  border-bottom: 1px solid #f5c6c4;
+}
+.result-item-body { padding: 16px; }
+
+.answer-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.answer-chip.correct-chip { background: #edf7f2; color: var(--color-success); }
+.answer-chip.wrong-chip   { background: #fff0ef; color: var(--color-error); }
+
+.explanation-box {
+  background: var(--color-bg);
+  border-left: 3px solid var(--color-primary);
+  padding: 10px 14px;
+  border-radius: 0 var(--radius-btn) var(--radius-btn) 0;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--color-text-muted);
+  margin-top: 12px;
+}
+
+/* ── Score badge ── */
+.score-badge {
+  font-family: 'Public Sans', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+.score-badge.high  { color: var(--color-success); }
+.score-badge.mid   { color: var(--color-primary); }
+.score-badge.low   { color: var(--color-error); }
+
+/* ── Question number badge ── */
+.q-meta {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+}
+
+/* ── Top nav bar ── */
+.ip-topbar {
+  background: var(--color-primary-dark);
+  color: var(--color-on-primary);
+  padding: 0 24px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.ip-topbar-brand {
+  font-family: 'Public Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--color-on-primary);
+}
+.ip-topbar-user {
+  font-size: 13px;
+  color: rgba(255,255,255,0.7);
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>문제 {{ index + 1 }} / {{ total }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body style="padding-top:4px;">
+
+  <!-- Viewport-top progress bar -->
+  <div class="quiz-progress-bar-wrap">
+    <div class="quiz-progress-bar-fill"
+         style="width:{{ ((index) / total * 100) | int }}%;"></div>
+  </div>
+
+  <!-- Top nav -->
+  <div class="ip-topbar">
+    <span class="ip-topbar-brand">퀴즈 학습</span>
+    <span class="ip-topbar-user">{{ session.get('username', '') }}</span>
+  </div>
+
+  <div style="max-width:680px; margin:0 auto; padding:32px 16px 48px;">
+
+    <!-- Meta: question count -->
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+      <span class="q-meta">문제 {{ index + 1 }} / {{ total }}</span>
+      <span class="q-meta" style="color:var(--color-primary);">
+        {{ (((index) / total) * 100) | int }}% 완료
+      </span>
+    </div>
+
+    {% if error %}
+    <div class="ip-alert ip-alert-warn">{{ error }}</div>
+    {% endif %}
+
+    <!-- Question card -->
+    <div class="ip-card" style="padding:24px; margin-bottom:12px;">
+      <p style="font-family:'Inter',sans-serif; font-size:18px; font-weight:400;
+                line-height:28px; color:var(--color-text); margin:0;">
+        {{ question['Question'] }}
+      </p>
+    </div>
+
+    <!-- Answer choices -->
+    <form action="/quiz" method="POST" id="quiz-form">
+      <div style="margin-bottom:32px;">
+        {% for val, label in [('a', question['Example_A']), ('b', question['Example_B']),
+                               ('c', question['Example_C']), ('d', question['Example_D'])] %}
+        <label class="choice-chip" id="chip-{{ val }}">
+          <input type="radio" name="answer" value="{{ val }}">
+          <span class="choice-letter">{{ val.upper() }}</span>
+          <span class="choice-text">{{ label }}</span>
+        </label>
+        {% endfor %}
+      </div>
+
+      <button type="submit" class="btn-ip-primary" id="submit-btn">
+        {% if index + 1 < total %}다음 문제 →{% else %}결과 보기 ✓{% endif %}
+      </button>
+
+    </form>
+  </div>
+
+  <script>
+    document.querySelectorAll('.choice-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.choice-chip').forEach(c => c.classList.remove('selected'));
+        chip.classList.add('selected');
+        chip.querySelector('input[type="radio"]').checked = true;
+      });
+    });
+  </script>
+</body>
+</html>

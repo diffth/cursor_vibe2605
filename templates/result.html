@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>결과보기 — {{ username }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <!-- Top nav -->
+  <div class="ip-topbar">
+    <span class="ip-topbar-brand">퀴즈 학습</span>
+    <span class="ip-topbar-user">{{ username }}</span>
+  </div>
+
+  <div style="max-width:720px; margin:0 auto; padding:32px 16px 64px;">
+
+    <!-- Score summary card -->
+    <div class="ip-card" style="padding:32px; text-align:center; margin-bottom:32px;">
+      <p style="font-family:'Inter',sans-serif; font-size:12px; font-weight:600;
+                text-transform:uppercase; letter-spacing:0.06em;
+                color:var(--color-text-muted); margin:0 0 12px;">최종 점수</p>
+
+      <div class="score-badge {% if score == total %}high{% elif score >= (total // 2) %}mid{% else %}low{% endif %}">
+        {{ score }}<span style="font-size:24px; font-weight:400; color:var(--color-text-muted);"> / {{ total }}</span>
+      </div>
+
+      <p style="font-size:14px; color:var(--color-text-muted); margin:12px 0 0;">
+        총점 : {{ (score / total * 100) | int }}점
+        &nbsp;·&nbsp;
+        정답 {{ score }}개 &nbsp;/&nbsp; 오답 {{ total - score }}개
+      </p>
+    </div>
+
+    <!-- Per-question result -->
+    {% for r in results %}
+    <div class="result-item">
+
+      <div class="result-item-header {% if r.is_correct %}correct{% else %}wrong{% endif %}">
+        <span>문제 {{ loop.index }}</span>
+        <span>{% if r.is_correct %}⭕ 정답{% else %}❌ 오답{% endif %}</span>
+      </div>
+
+      <div class="result-item-body">
+        <!-- Question text -->
+        <p style="font-size:16px; line-height:24px; font-weight:600;
+                  color:var(--color-text); margin:0 0 14px;">
+          {{ r.question }}
+        </p>
+
+        <!-- Choice list -->
+        <ul style="list-style:none; padding:0; margin:0 0 16px;">
+          {% set my_l  = r.my_answer[0]      | lower if r.my_answer      else '' %}
+          {% set cor_l = r.correct_answer[0] | lower if r.correct_answer else '' %}
+          {% for val, label in [('a', r.example_a), ('b', r.example_b),
+                                 ('c', r.example_c), ('d', r.example_d)] %}
+          <li style="display:flex; align-items:flex-start; gap:10px; padding:8px 10px;
+                     border-radius:4px; margin-bottom:4px;
+                     {% if val == cor_l %}background:#edf7f2; border:1px solid #c3e6d4;
+                     {% elif val == my_l and not r.is_correct %}background:#fff0ef; border:1px solid #f5c6c4;
+                     {% else %}background:transparent; border:1px solid transparent; {% endif %}
+                     ">
+            <span style="flex-shrink:0; width:22px; height:22px; border-radius:50%;
+                         font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center;
+                         {% if val == cor_l %}background:var(--color-success); color:#fff;
+                         {% elif val == my_l and not r.is_correct %}background:var(--color-error); color:#fff;
+                         {% else %}background:var(--color-hover-chip); color:var(--color-text-muted); {% endif %}
+                         ">{{ val.upper() }}</span>
+            <span style="font-size:15px; line-height:22px; padding-top:0; color:var(--color-text);">
+              {{ label }}
+              {% if val == cor_l %}
+                <span style="font-size:12px; font-weight:600; color:var(--color-success); margin-left:4px;">← 정답</span>
+              {% elif val == my_l and not r.is_correct %}
+                <span style="font-size:12px; font-weight:600; color:var(--color-error); margin-left:4px;">← 내 답</span>
+              {% endif %}
+            </span>
+          </li>
+          {% endfor %}
+        </ul>
+
+        <!-- Answer badges -->
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
+          <span class="answer-chip {% if r.is_correct %}correct-chip{% else %}wrong-chip{% endif %}">
+            내 답: {{ r.my_answer.upper() if r.my_answer else '미선택' }}
+          </span>
+          <span class="answer-chip correct-chip">
+            정답: {{ r.correct_answer }}
+          </span>
+        </div>
+
+        <!-- Explanation -->
+        <div class="explanation-box">
+          💡 {{ r.explanation }}
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+
+    <!-- Bottom actions -->
+    <div style="margin-top:32px; display:flex; flex-direction:column; gap:10px;">
+      <a href="/quiz" class="btn-ip-primary" style="text-decoration:none; display:block; text-align:center;">
+        🔄 문제 풀기
+      </a>
+      <a href="/logout" class="btn-ip-outline" style="text-decoration:none; display:block; text-align:center;">
+        로그아웃
+      </a>
+    </div>
+
+  </div>
+
+</body>
+</html>

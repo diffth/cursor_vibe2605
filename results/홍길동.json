@@ -1,0 +1,884 @@
+[
+  {
+    "date": "2026-05-23T14:22:42",
+    "score": 0,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 빈칸에 알맞은 접속사를 고르시오. I will call you ____ I arrive at the station.",
+        "my_answer": "a",
+        "correct_answer": "c. when",
+        "is_correct": false,
+        "explanation": "'when'은 시간 접속사로, '내가 도착할 때'라는 의미를 전달합니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. If I ___ you, I would apologize.",
+        "my_answer": "a",
+        "correct_answer": "c. were",
+        "is_correct": false,
+        "explanation": "가정법 과거를 사용하는 조건문입니다. \"If + 주어 + 과거형\"이 올바르며, 여기서는 \"were\"가 적합합니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. If I was you, I would apologize.",
+        "my_answer": "a",
+        "correct_answer": "c. were",
+        "is_correct": false,
+        "explanation": "이 문장은 가정법 과거를 다루는 문제입니다. \"If I were you\"가 올바른 표현입니다. \"Be\" 동사는 가정법에서 \"were\"를 써야 하며, 이는 현재 사실과 반대 상황을 가정할 때 사용됩니다. 따라서 정답은 c입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "b. She goes to school every day.",
+        "is_correct": false,
+        "explanation": "이 문장은 현재 시제의 일반적인 진술입니다. 3인칭 단수 주어 'She'는 동사에 -s 또는 -es를 붙여야 하며, 'go'는 'goes'로 변화되어야 맞습니다."
+      },
+      {
+        "question": "다음 중 현재진행형이 아닌 문장을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "c. He was sleeping.",
+        "is_correct": false,
+        "explanation": "'He was sleeping'은 과거 진행형입니다. 나머지 문장은 현재진행형입니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-23T14:26:37",
+    "score": 4,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 중 조동사의 용법이 적절하지 않은 문장을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "a. She can plays the piano.",
+        "is_correct": true,
+        "explanation": "조동사 뒤에는 동사원형이 와야 합니다. 따라서 'plays'가 아닌 'play'가 되어야 올바른 문장입니다."
+      },
+      {
+        "question": "다음 문장에서 빈칸에 알맞은 접속사를 고르시오. I will call you ____ I arrive at the station.",
+        "my_answer": "a",
+        "correct_answer": "c. when",
+        "is_correct": false,
+        "explanation": "'when'은 시간 접속사로, '내가 도착할 때'라는 의미를 전달합니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. They is going to the market.",
+        "my_answer": "a",
+        "correct_answer": "a. is",
+        "is_correct": true,
+        "explanation": "이 문장은 주어 \"They\"에 대한 동사 일치 문제입니다. \"They\"는 복수 주어이므로 \"are\"가 맞아야 합니다. 따라서 정답은 a입니다."
+      },
+      {
+        "question": "다음 문장에서 문법적으로 올바른 문장을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "a. She has already finished her homework.",
+        "is_correct": true,
+        "explanation": "현재 완료 시제는 'has/have + 과거분사'로 구성되며, 'She has already finished her homework.'가 옳은 표현입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 맞는 것을 고르시오. They ____ to the park every Sunday.",
+        "my_answer": "a",
+        "correct_answer": "a. go",
+        "is_correct": true,
+        "explanation": "이 문장은 복수 주어 'They'와 함께 현재 시제 동사 'go'의 기본형을 사용합니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-23T14:26:46",
+    "score": 3,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장을 올바르게 고치시오. They was playing football.",
+        "my_answer": "a",
+        "correct_answer": "b. were",
+        "is_correct": false,
+        "explanation": "'they'는 복수이므로 'was' 대신 'were'가 와야 합니다. 따라서 'They were playing football.'이 맞습니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. They have been living in Paris ___ 2010.",
+        "my_answer": "a",
+        "correct_answer": "a. since",
+        "is_correct": true,
+        "explanation": "\"since + 특정 시점\"은 특정 시점 이후 지속된 동작에 사용됩니다. \"2010\"이 그 시점입니다."
+      },
+      {
+        "question": "다음 중 올바른 비교급 표현이 아닌 것을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "a. more better",
+        "is_correct": true,
+        "explanation": "비교급은 형용사 자체의 비교급 형태를 사용하거나 'more + 형용사'로 씁니다. 'better'는 already 비교급이므로 'more better'는 중복 표현입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. Neither the teacher nor the students ___ prepared for the test.",
+        "my_answer": "a",
+        "correct_answer": "b. were",
+        "is_correct": false,
+        "explanation": "복수 주어 \"neither...nor\"는 동사를 복수형으로 취합니다. 따라서 \"were\"가 맞습니다."
+      },
+      {
+        "question": "빈칸에 알맞은 것을 고르시오. If I _______ enough money, I will buy a new car.",
+        "my_answer": "a",
+        "correct_answer": "a. have",
+        "is_correct": true,
+        "explanation": "조건문에서 'if'절은 현재형을 사용하며, 'if + 현재형, will + 동사원형' 구조입니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-23T14:26:55",
+    "score": 2,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 올바른 표현을 고르시오. He doesn’t like coffee, ______ he often drinks tea instead.",
+        "my_answer": "a",
+        "correct_answer": "b. but",
+        "is_correct": false,
+        "explanation": "‘but’은 대조를 나타내며, 문장의 의미와 잘 어울립니다. ‘He doesn’t like coffee, but he often drinks tea instead.’"
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. If I ___ you, I would apologize.",
+        "my_answer": "a",
+        "correct_answer": "c. were",
+        "is_correct": false,
+        "explanation": "가정법 과거를 사용하는 조건문입니다. \"If + 주어 + 과거형\"이 올바르며, 여기서는 \"were\"가 적합합니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 맞는 것을 고르시오. They ____ to the park every Sunday.",
+        "my_answer": "a",
+        "correct_answer": "a. go",
+        "is_correct": true,
+        "explanation": "이 문장은 복수 주어 'They'와 함께 현재 시제 동사 'go'의 기본형을 사용합니다."
+      },
+      {
+        "question": "다음 문장에서 문법적 오류를 찾으시오. He can swimming very well.",
+        "my_answer": "a",
+        "correct_answer": "b. swimming",
+        "is_correct": false,
+        "explanation": "‘can’은 조동사로 뒤에 동사 원형이 와야 하며, ‘swimming’은 동명사입니다. 올바른 표현은 ‘He can swim very well.’입니다."
+      },
+      {
+        "question": "다음 문장에서 문법적으로 틀린 부분을 고르시오. She don't like apples.",
+        "my_answer": "a",
+        "correct_answer": "a. don't",
+        "is_correct": true,
+        "explanation": "이 문장은 주어가 3인칭 단수일 때 동사 'do'의 부정형 'don't'이 사용되어야 하며, 현재 시제에서는 'doesn't'가 맞습니다. 따라서 'She don't like'는 문법적으로 틀립니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-23T14:27:04",
+    "score": 2,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 가장 적절한 표현은 무엇입니까? I have been waiting for you ___ two hours.",
+        "my_answer": "a",
+        "correct_answer": "b. for",
+        "is_correct": false,
+        "explanation": "'for'는 기간을 나타낼 때 사용하며, 'for two hours'는 '2시간 동안'을 의미합니다."
+      },
+      {
+        "question": "빈칸에 알맞은 조동사를 넣으세요. You ___ see a doctor if you're feeling sick.",
+        "my_answer": "a",
+        "correct_answer": "a. should",
+        "is_correct": true,
+        "explanation": "'should'는 조언을 할 때 사용되며, '너는 병이 들면 의사를 봐야 한다'는 의미로 적합합니다."
+      },
+      {
+        "question": "빈칸에 알맞은 것을 고르시오. I wish I _______ taller.",
+        "my_answer": "a",
+        "correct_answer": "b. were",
+        "is_correct": false,
+        "explanation": "'Wish' 표현에서는 현재 사실과 반대되는 소망을 나타낼 때 'were'를 사용합니다."
+      },
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 가장 적절한 것은? They ____ playing soccer when I arrived.",
+        "my_answer": "a",
+        "correct_answer": "a. were",
+        "is_correct": true,
+        "explanation": "과거 진행형을 나타낼 때 주어가 복수이면 'were'를 쓴다."
+      },
+      {
+        "question": "다음 문장에서 틀린 부분을 고르시오. He has visited Paris last year.",
+        "my_answer": "a",
+        "correct_answer": "c. last year",
+        "is_correct": false,
+        "explanation": "이 문장은 과거 시제의 시간 표현과 관련된 문제입니다. \"last year\"는 과거의 특정 시점을 나타내므로, 과거 완료(\"has visited\") 대신 과거형(\"visited\")이 적절합니다. 따라서 틀린 부분은 c입니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-23T14:27:13",
+    "score": 3,
+    "total": 5,
+    "questions": [
+      {
+        "question": "빈칸에 알맞은 전치사를 고르시오. She is interested ___ learning new languages.",
+        "my_answer": "a",
+        "correct_answer": "a. in",
+        "is_correct": true,
+        "explanation": "이 문장은 \"interested\" 뒤에 오는 전치사로 \"in\"이 맞습니다. 정답은 a입니다."
+      },
+      {
+        "question": "다음 문장을 올바른 형태로 바꾸시오. They ___ (study) English every day.",
+        "my_answer": "a",
+        "correct_answer": "a. study",
+        "is_correct": true,
+        "explanation": "주어 'They'는 복수형이므로 동사 'study'의 기본형을 사용해야 합니다. 따라서 정답은 'study'입니다."
+      },
+      {
+        "question": "다음 빈칸에 알맞은 전치사를 고르시오. He is good ____ playing the piano.",
+        "my_answer": "a",
+        "correct_answer": "a. at",
+        "is_correct": true,
+        "explanation": "'good at ~'는 '~에 능하다'라는 의미로 사용됩니다. 따라서 정답은 'at'입니다."
+      },
+      {
+        "question": "다음 문장에서 부정문으로 바른 것을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "b. She can’t speak French.",
+        "is_correct": false,
+        "explanation": "조동사 'can't' 뒤에는 동사 원형이 와야 하며, 'speaks'는 잘못된 형태입니다. 따라서 's'를 빼야 합니다."
+      },
+      {
+        "question": "다음 문장에서 문법적 오류를 찾으시오. Neither of the students has finished their homework.",
+        "my_answer": "a",
+        "correct_answer": "d. their homework",
+        "is_correct": false,
+        "explanation": "'Neither'는 단수형 주어이므로 소유격은 'his'가 맞으며, 'their'는 부적절합니다. 정답은 'their homework' 대신 'his homework'입니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-23T14:29:13",
+    "score": 3,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적으로 옳지 않은 것을 고르시오. She goes to school every day.",
+        "my_answer": "b",
+        "correct_answer": "b. goes",
+        "is_correct": true,
+        "explanation": "현재 시제의 일반적인 활용으로 주어가 3인칭 단수일 때 'go' 대신 'goes'를 사용한다."
+      },
+      {
+        "question": "다음 빈칸에 알맞은 전치사를 고르시오. He is good ____ playing the piano.",
+        "my_answer": "a",
+        "correct_answer": "a. at",
+        "is_correct": true,
+        "explanation": "'good at ~'는 '~에 능하다'라는 의미로 사용됩니다. 따라서 정답은 'at'입니다."
+      },
+      {
+        "question": "다음 문장에서 문법적 오류를 찾으시오. She was tired because she didn’t slept well.",
+        "my_answer": "b",
+        "correct_answer": "c. didn’t",
+        "is_correct": false,
+        "explanation": "조동사 ‘did’와 함께 동사 원형 ‘sleep’이 와야 하는데, ‘slept’는 과거형입니다. 올바른 표현은 ‘didn’t sleep’입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른지 판단하시오. Neither of the students _____ submitted their assignment yet.",
+        "my_answer": "a",
+        "correct_answer": "a. has",
+        "is_correct": true,
+        "explanation": "'Neither of the students'는 단수이므로 'has'를 사용합니다. 'their'는 복수 소유형용사지만, 주어의 수에 맞춰야 하므로 여기서는 문법적 오류는 없습니다."
+      },
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 가장 적절한 표현은 무엇입니까? She ___ her homework before dinner.",
+        "my_answer": "a",
+        "correct_answer": "c. has finished",
+        "is_correct": false,
+        "explanation": "현재완료 'has finished'는 완료 시점이 현재와 관련 있을 때 사용됩니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-23T14:30:19",
+    "score": 0,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 중 동명사가 알맞게 사용된 문장을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "c. She avoided meeting him.",
+        "is_correct": false,
+        "explanation": "avoid는 동명사를 목적어로 취하는 동사입니다. 따라서 'avoided meeting'이 적절한 표현입니다."
+      },
+      {
+        "question": "다음 빈칸에 들어갈 가장 알맞은 것은 무엇입니까? I ___ to the store yesterday.",
+        "my_answer": "c",
+        "correct_answer": "b. went",
+        "is_correct": false,
+        "explanation": "과거 시제를 나타내기 위해 \"go\"의 과거형인 \"went\"를 사용해야 합니다. 과거 시제 문장입니다."
+      },
+      {
+        "question": "다음 문장에서 문법적으로 올바른 것을 고르시오. I have been to Japan last year.",
+        "my_answer": "a",
+        "correct_answer": "d. last year",
+        "is_correct": false,
+        "explanation": "이 문장은 시간 표현과 완료 시제의 사용에 관한 문제입니다. \"last year\"는 특정 과거 시점이므로, 현재 완료 \"have been\" 대신 단순 과거 \"went\"가 적절합니다. 하지만 보기 중에 정답이 없으므로 정답은 d로 하고, 오류를 묻는 문제입니다. (이 경우 정답이 없음을 감안하여 수정 필요)"
+      },
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 가장 적절한 표현은 무엇입니까? I have been waiting for you ___ two hours.",
+        "my_answer": "a",
+        "correct_answer": "b. for",
+        "is_correct": false,
+        "explanation": "'for'는 기간을 나타낼 때 사용하며, 'for two hours'는 '2시간 동안'을 의미합니다."
+      },
+      {
+        "question": "다음 문장에서 빈칸에 알맞은 접속사를 고르시오. I will call you ____ I arrive at the station.",
+        "my_answer": "a",
+        "correct_answer": "c. when",
+        "is_correct": false,
+        "explanation": "'when'은 시간 접속사로, '내가 도착할 때'라는 의미를 전달합니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T08:52:56",
+    "score": 2,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. They is going to the market.",
+        "my_answer": "a",
+        "correct_answer": "a. is",
+        "is_correct": true,
+        "explanation": "이 문장은 주어 \"They\"에 대한 동사 일치 문제입니다. \"They\"는 복수 주어이므로 \"are\"가 맞아야 합니다. 따라서 정답은 a입니다."
+      },
+      {
+        "question": "다음 문장에서 틀린 부분을 고르시오. He has visited Paris last year.",
+        "my_answer": "c",
+        "correct_answer": "c. last year",
+        "is_correct": true,
+        "explanation": "이 문장은 과거 시제의 시간 표현과 관련된 문제입니다. \"last year\"는 과거의 특정 시점을 나타내므로, 과거 완료(\"has visited\") 대신 과거형(\"visited\")이 적절합니다. 따라서 틀린 부분은 c입니다."
+      },
+      {
+        "question": "다음 문장에서 문법적 오류를 찾으시오. Having finished the project, the team went out for dinner.",
+        "my_answer": "c",
+        "correct_answer": "b. the team",
+        "is_correct": false,
+        "explanation": "'Having finished'는 주어 'the team'과 일치하지 않아 문법적 오류입니다. 이 구조는 주어가 'Having' 뒤에 오는 분사구문으로, 주어와 일치해야 합니다."
+      },
+      {
+        "question": "다음 문장을 올바른 형태로 바꾸시오. They ___ (study) English every day.",
+        "my_answer": "c",
+        "correct_answer": "a. study",
+        "is_correct": false,
+        "explanation": "주어 'They'는 복수형이므로 동사 'study'의 기본형을 사용해야 합니다. 따라서 정답은 'study'입니다."
+      },
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 알맞은 말을 고르시오. If I ______ enough money, I will buy a new car.",
+        "my_answer": "b",
+        "correct_answer": "a. have",
+        "is_correct": false,
+        "explanation": "‘if’ 조건절은 현재 시제로, ‘have’는 현재형으로 조건절에 적합합니다. 주절은 ‘will’을 사용해서 미래를 나타냅니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:05:42",
+    "score": 0,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 올바른 시제는 무엇인가요? They _______ playing soccer every Saturday.",
+        "my_answer": "a",
+        "correct_answer": "c. are enjoying",
+        "is_correct": false,
+        "explanation": "현재 진행형 시제는 'are + 동사 원형 + ing'로, 매주 반복하는 행동에 적합합니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적으로 올바른 것을 고르시오. She _____ to school every day.",
+        "my_answer": "a",
+        "correct_answer": "b. goes",
+        "is_correct": false,
+        "explanation": "이 문장은 현재 시제 일반 동사 사용에 관한 문제입니다. 주어가 3인칭 단수(She)이기 때문에 동사 'go'에 -s를 붙인 'goes'가 맞습니다."
+      },
+      {
+        "question": "빈칸에 알맞은 전치사를 넣으세요. He is good ___ playing the piano.",
+        "my_answer": "c",
+        "correct_answer": "b. at",
+        "is_correct": false,
+        "explanation": "'good at' 표현은 어떤 능력이나 기술에 뛰어남을 나타낼 때 사용됩니다. 따라서 정답은 'at'입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. Neither the teacher nor the students ___ prepared for the test.",
+        "my_answer": "a",
+        "correct_answer": "b. were",
+        "is_correct": false,
+        "explanation": "복수 주어 \"neither...nor\"는 동사를 복수형으로 취합니다. 따라서 \"were\"가 맞습니다."
+      },
+      {
+        "question": "다음 문장에서 문법적 오류를 바로잡은 것을 고르시오.",
+        "my_answer": "d",
+        "correct_answer": "b. She suggested going to the park.",
+        "is_correct": false,
+        "explanation": "'suggest'는 목적어로 동명사를 취하므로, 'to go' 대신 'going'이 맞으며, 'suggested' 뒤에는 목적격 동명사가 와야 합니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:06:06",
+    "score": 3,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 중 의문문이 올바르게 만들어진 것은?",
+        "my_answer": "a",
+        "correct_answer": "a. Do you like coffee?",
+        "is_correct": true,
+        "explanation": "의문문은 조동사 'do'를 주어 앞에 붙여서 만든다."
+      },
+      {
+        "question": "다음 문장에서 문법적으로 올바른 것을 고르시오. If I had known about the meeting, I would have gone.",
+        "my_answer": "a",
+        "correct_answer": "a. had",
+        "is_correct": true,
+        "explanation": "가정법 과거완료 표현으로, 'If + 주어 + had + 과거분사, 주어 + would have + 과거분사' 구조입니다."
+      },
+      {
+        "question": "다음 문장에서 문법적으로 틀린 부분을 고르시오. She don't like apples.",
+        "my_answer": "a",
+        "correct_answer": "a. don't",
+        "is_correct": true,
+        "explanation": "이 문장은 주어가 3인칭 단수일 때 동사 'do'의 부정형 'don't'이 사용되어야 하며, 현재 시제에서는 'doesn't'가 맞습니다. 따라서 'She don't like'는 문법적으로 틀립니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "b. She goes to school every day.",
+        "is_correct": false,
+        "explanation": "이 문장은 현재 시제의 일반적인 진술입니다. 3인칭 단수 주어 'She'는 동사에 -s 또는 -es를 붙여야 하며, 'go'는 'goes'로 변화되어야 맞습니다."
+      },
+      {
+        "question": "다음 문장에서 옳은 문장을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "b. He can play the piano.",
+        "is_correct": false,
+        "explanation": "조동사 'can' 뒤에는 동사 원형이 와야 하며, 'plays'는 틀립니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:06:39",
+    "score": 0,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 가장 적절한 표현은 무엇입니까? She ___ her homework before dinner.",
+        "my_answer": "d",
+        "correct_answer": "c. has finished",
+        "is_correct": false,
+        "explanation": "현재완료 'has finished'는 완료 시점이 현재와 관련 있을 때 사용됩니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적으로 옳은 것을 고르시오. She ________ to the store every morning.",
+        "my_answer": "d",
+        "correct_answer": "a. goes",
+        "is_correct": false,
+        "explanation": "현재 시제의 일반 동사 'go'의 3인칭 단수형은 'goes'입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적으로 오류가 없는 것을 고르시오. She doesn't like coffee, but she enjoys tea.",
+        "my_answer": "d",
+        "correct_answer": "a. doesn't",
+        "is_correct": false,
+        "explanation": "이 문장은 부정문과 긍정문이 연결된 복합 문장입니다. 문법적으로 올바른 형태입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적으로 틀린 것을 고르시오. They has a big house.",
+        "my_answer": "d",
+        "correct_answer": "a. has",
+        "is_correct": false,
+        "explanation": "주어 'They'는 복수이므로 동사 'have'를 사용해야 하며, 'has'는 틀렸습니다."
+      },
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 알맞은 말을 고르시오. If I ______ enough money, I will buy a new car.",
+        "my_answer": "d",
+        "correct_answer": "a. have",
+        "is_correct": false,
+        "explanation": "‘if’ 조건절은 현재 시제로, ‘have’는 현재형으로 조건절에 적합합니다. 주절은 ‘will’을 사용해서 미래를 나타냅니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:41:09",
+    "score": 1,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. They have been living in Paris ___ 2010.",
+        "my_answer": "a",
+        "correct_answer": "a. since",
+        "is_correct": true,
+        "explanation": "\"since + 특정 시점\"은 특정 시점 이후 지속된 동작에 사용됩니다. \"2010\"이 그 시점입니다."
+      },
+      {
+        "question": "다음 중 현재진행형이 아닌 문장을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "c. He was sleeping.",
+        "is_correct": false,
+        "explanation": "'He was sleeping'은 과거 진행형입니다. 나머지 문장은 현재진행형입니다."
+      },
+      {
+        "question": "다음 문장에서 옳은 문장을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "b. He can play the piano.",
+        "is_correct": false,
+        "explanation": "조동사 'can' 뒤에는 동사 원형이 와야 하며, 'plays'는 틀립니다."
+      },
+      {
+        "question": "빈칸에 알맞은 전치사를 고르시오. I am interested ___ learning foreign languages.",
+        "my_answer": "a",
+        "correct_answer": "b. in",
+        "is_correct": false,
+        "explanation": "'interested'는 '~에 관심이 있다'라는 의미로, 'interested in'이 올바른 표현입니다."
+      },
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 가장 적절한 표현은 무엇입니까? She ___ her homework before dinner.",
+        "my_answer": "a",
+        "correct_answer": "c. has finished",
+        "is_correct": false,
+        "explanation": "현재완료 'has finished'는 완료 시점이 현재와 관련 있을 때 사용됩니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:44:41",
+    "score": 0,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적으로 틀린 것을 고르시오. They has a big house.",
+        "my_answer": "d",
+        "correct_answer": "a. has",
+        "is_correct": false,
+        "explanation": "주어 'They'는 복수이므로 동사 'have'를 사용해야 하며, 'has'는 틀렸습니다."
+      },
+      {
+        "question": "다음 문장에서 문법적으로 올바른 문장을 고르시오. If I ___ you, I would take that job.",
+        "my_answer": "d",
+        "correct_answer": "c. were",
+        "is_correct": false,
+        "explanation": "가정법 과거에서는 'if + 주어 + were'를 사용합니다."
+      },
+      {
+        "question": "다음 문장에서 문법적으로 올바른 문장을 고르시오.",
+        "my_answer": "d",
+        "correct_answer": "a. She has already finished her homework.",
+        "is_correct": false,
+        "explanation": "현재 완료 시제는 'has/have + 과거분사'로 구성되며, 'She has already finished her homework.'가 옳은 표현입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. She don't like coffee.",
+        "my_answer": "b",
+        "correct_answer": "d. doesn't",
+        "is_correct": false,
+        "explanation": "이 문장은 현재 시제의 일인칭 단수 주어에 대한 조동사 사용을 다루는 문제입니다. \"She\"는 3인칭 단수이기 때문에 \"do\"의 현재형인 \"does\"를 사용해야 하며, 부정문은 \"does not\" 또는 축약형 \"doesn't\"가 맞습니다. 따라서 정답은 d입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. If I ___ you, I would apologize.",
+        "my_answer": "d",
+        "correct_answer": "c. were",
+        "is_correct": false,
+        "explanation": "가정법 과거를 사용하는 조건문입니다. \"If + 주어 + 과거형\"이 올바르며, 여기서는 \"were\"가 적합합니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:48:26",
+    "score": 4,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 알맞은 말을 고르시오. If I ______ enough money, I will buy a new car.",
+        "my_answer": "a",
+        "correct_answer": "a. have",
+        "is_correct": true,
+        "explanation": "‘if’ 조건절은 현재 시제로, ‘have’는 현재형으로 조건절에 적합합니다. 주절은 ‘will’을 사용해서 미래를 나타냅니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 맞는 것을 고르시오. They ____ to the park every Sunday.",
+        "my_answer": "a",
+        "correct_answer": "a. go",
+        "is_correct": true,
+        "explanation": "이 문장은 복수 주어 'They'와 함께 현재 시제 동사 'go'의 기본형을 사용합니다."
+      },
+      {
+        "question": "다음 문장에서 문법적으로 올바른 것을 고르시오. I have been to Japan last year.",
+        "my_answer": "a",
+        "correct_answer": "d. last year",
+        "is_correct": false,
+        "explanation": "이 문장은 시간 표현과 완료 시제의 사용에 관한 문제입니다. \"last year\"는 특정 과거 시점이므로, 현재 완료 \"have been\" 대신 단순 과거 \"went\"가 적절합니다. 하지만 보기 중에 정답이 없으므로 정답은 d로 하고, 오류를 묻는 문제입니다. (이 경우 정답이 없음을 감안하여 수정 필요)"
+      },
+      {
+        "question": "다음 중 올바른 비교급 표현이 아닌 것을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "a. more better",
+        "is_correct": true,
+        "explanation": "비교급은 형용사 자체의 비교급 형태를 사용하거나 'more + 형용사'로 씁니다. 'better'는 already 비교급이므로 'more better'는 중복 표현입니다."
+      },
+      {
+        "question": "빈칸에 알맞은 것을 고르시오. If I _______ enough money, I will buy a new car.",
+        "my_answer": "a",
+        "correct_answer": "a. have",
+        "is_correct": true,
+        "explanation": "조건문에서 'if'절은 현재형을 사용하며, 'if + 현재형, will + 동사원형' 구조입니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:48:35",
+    "score": 1,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 문법적 오류를 찾으시오. He can swimming very well.",
+        "my_answer": "a",
+        "correct_answer": "b. swimming",
+        "is_correct": false,
+        "explanation": "‘can’은 조동사로 뒤에 동사 원형이 와야 하며, ‘swimming’은 동명사입니다. 올바른 표현은 ‘He can swim very well.’입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적 오류를 고르시오. The teacher explained the problem clear.",
+        "my_answer": "a",
+        "correct_answer": "d. clear",
+        "is_correct": false,
+        "explanation": "형용사 'clear'는 부사로 바꾸어 'clearly'로 써야 합니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. She don't like coffee.",
+        "my_answer": "a",
+        "correct_answer": "d. doesn't",
+        "is_correct": false,
+        "explanation": "이 문장은 현재 시제의 일인칭 단수 주어에 대한 조동사 사용을 다루는 문제입니다. \"She\"는 3인칭 단수이기 때문에 \"do\"의 현재형인 \"does\"를 사용해야 하며, 부정문은 \"does not\" 또는 축약형 \"doesn't\"가 맞습니다. 따라서 정답은 d입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적으로 올바른 것을 고르시오. If he ____ earlier, he wouldn't have missed the train.",
+        "my_answer": "a",
+        "correct_answer": "c. had arrived",
+        "is_correct": false,
+        "explanation": "가정법 과거완료 구조입니다. 과거 사실과 반대의 상황을 나타냅니다."
+      },
+      {
+        "question": "다음 문장에서 수일치 오류를 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "a. The children plays outside.",
+        "is_correct": true,
+        "explanation": "'Children'은 복수 명사로 'play' 또는 'are playing'이 올바르며, 'plays'는 단수 동사이기 때문에 오류입니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:48:44",
+    "score": 2,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 문법적 오류를 수정하시오. Neither of the boys are guilty.",
+        "my_answer": "a",
+        "correct_answer": "c. are",
+        "is_correct": false,
+        "explanation": "‘Neither’는 단수 주어이므로 ‘is’를 사용해야 합니다. 올바른 문장은 ‘Neither of the boys is guilty.’입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적으로 올바른 것을 고르시오. She has finished her homework.",
+        "my_answer": "a",
+        "correct_answer": "a. has",
+        "is_correct": true,
+        "explanation": "현재완료 시제입니다. 'She'는 3인칭 단수이므로 'has'를 사용해야 합니다."
+      },
+      {
+        "question": "다음 중 문장에서 시제 일치가 올바른 것을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "b. She finished her homework yesterday.",
+        "is_correct": false,
+        "explanation": "과거 시제 'finished'는 'yesterday'와 함께 과거를 나타내는 부사와 어울립니다. 따라서 문법적으로 맞습니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오.",
+        "my_answer": "a",
+        "correct_answer": "b. She goes to school every day.",
+        "is_correct": false,
+        "explanation": "이 문장은 현재 시제의 일반적인 진술입니다. 3인칭 단수 주어 'She'는 동사에 -s 또는 -es를 붙여야 하며, 'go'는 'goes'로 변화되어야 맞습니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적으로 옳은 것을 고르시오. She ________ to the store every morning.",
+        "my_answer": "a",
+        "correct_answer": "a. goes",
+        "is_correct": true,
+        "explanation": "현재 시제의 일반 동사 'go'의 3인칭 단수형은 'goes'입니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:48:53",
+    "score": 2,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 밑줄 친 부분의 문법적 오류를 고치시오. Neither of the students have completed their homework yet.",
+        "my_answer": "a",
+        "correct_answer": "b. have completed",
+        "is_correct": false,
+        "explanation": "'Neither'는 단수 주어이므로, 동사는 'has'를 써야 합니다. 올바른 문장은 \"Neither of the students has completed his or her homework yet.\" 또는 'their'를 사용하려면 'students'가 복수이니 'have'가 맞지만, 'neither'는 단수이므로 'has'가 정답입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. The book ___ on the table when I arrived.",
+        "my_answer": "a",
+        "correct_answer": "a. was lying",
+        "is_correct": true,
+        "explanation": "과거 진행형을 사용하여 \"그 책이 그때 책상이 위에 누워 있었다\"는 의미를 나타냅니다."
+      },
+      {
+        "question": "다음 문장에서 문법적 오류를 찾으시오. He can to swim very well.",
+        "my_answer": "a",
+        "correct_answer": "b. to",
+        "is_correct": false,
+        "explanation": "이 문장은 조동사 \"can\" 뒤에는 \"to\" 없이 동사 원형이 와야 하는데, \"to\"가 사용되어 오류입니다. 정답은 b입니다."
+      },
+      {
+        "question": "다음 빈칸에 알맞은 전치사를 고르시오. He is good ____ playing the piano.",
+        "my_answer": "a",
+        "correct_answer": "a. at",
+        "is_correct": true,
+        "explanation": "'good at ~'는 '~에 능하다'라는 의미로 사용됩니다. 따라서 정답은 'at'입니다."
+      },
+      {
+        "question": "다음 중 올바른 복수형을 고르시오. Child",
+        "my_answer": "a",
+        "correct_answer": "b. children",
+        "is_correct": false,
+        "explanation": "명사의 복수형은 'child'에서 'children'입니다. 불규칙 복수형으로, 'childs'나 'childes'는 틀립니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:49:02",
+    "score": 4,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. She ___ to the concert if she ___ enough money.",
+        "my_answer": "a",
+        "correct_answer": "a. will go / has",
+        "is_correct": true,
+        "explanation": "미래의 가능성을 나타내는 조건문이며, \"if\"절에는 현재 시제 \"has\"가 오고, 주절에는 \"will\"이 사용됩니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적 오류를 고르시오. The teacher explained the problem clear.",
+        "my_answer": "a",
+        "correct_answer": "d. clear",
+        "is_correct": false,
+        "explanation": "형용사 'clear'는 부사로 바꾸어 'clearly'로 써야 합니다."
+      },
+      {
+        "question": "다음 문장에서 의미가 자연스럽게 연결되도록 빈칸에 넣을 적절한 표현을 고르시오. I will go to the party ___ I finish my homework.",
+        "my_answer": "a",
+        "correct_answer": "a. when",
+        "is_correct": true,
+        "explanation": "'when'은 '내가 숙제를 끝내면 파티에 갈 것이다'라는 의미로, 시간적 조건을 나타냅니다. 따라서 정답은 'when'입니다."
+      },
+      {
+        "question": "다음 문장에서 올바른 부사 위치를 고르시오. She speaks English fluently.",
+        "my_answer": "a",
+        "correct_answer": "a. fluently",
+        "is_correct": true,
+        "explanation": "부사는 동사 바로 뒤 또는 문장 끝에 올 수 있으며, 여기서는 'speaks' 뒤에 'fluently'가 적합합니다."
+      },
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 가장 적절한 것을 고르시오. They ___ to the park every Sunday.",
+        "my_answer": "a",
+        "correct_answer": "a. go",
+        "is_correct": true,
+        "explanation": "일반 현재 시제입니다. 주어가 복수이므로 'go'를 사용합니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:49:11",
+    "score": 2,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 중 주어와 동사의 일치가 올바르게 이루어진 문장은?",
+        "my_answer": "a",
+        "correct_answer": "d. We are studying for the test.",
+        "is_correct": false,
+        "explanation": "주어인 We와 동사 studying 사이의 일치가 올바르게 이루어진 문장입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분 중 문법적으로 올바른 것을 고르시오. He suggested that she ____ the report by tomorrow.",
+        "my_answer": "a",
+        "correct_answer": "a. finish",
+        "is_correct": true,
+        "explanation": "제안이나 요구를 나타내는 동사 'suggest'는 'that + 주어 + 동사원형' 구조를 취합니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. She don't like coffee.",
+        "my_answer": "a",
+        "correct_answer": "d. doesn't",
+        "is_correct": false,
+        "explanation": "이 문장은 현재 시제의 일인칭 단수 주어에 대한 조동사 사용을 다루는 문제입니다. \"She\"는 3인칭 단수이기 때문에 \"do\"의 현재형인 \"does\"를 사용해야 하며, 부정문은 \"does not\" 또는 축약형 \"doesn't\"가 맞습니다. 따라서 정답은 d입니다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. They is going to the market.",
+        "my_answer": "a",
+        "correct_answer": "a. is",
+        "is_correct": true,
+        "explanation": "이 문장은 주어 \"They\"에 대한 동사 일치 문제입니다. \"They\"는 복수 주어이므로 \"are\"가 맞아야 합니다. 따라서 정답은 a입니다."
+      },
+      {
+        "question": "다음 문장에서 문법적 오류를 찾으시오. Neither of the boys have finished their homework.",
+        "my_answer": "a",
+        "correct_answer": "b. have",
+        "is_correct": false,
+        "explanation": "이 문장은 \"Neither of the\" 구문과 동사 일치에 관한 문제입니다. \"Neither\"는 단수 명사이므로, 동사는 \"has\"가 맞습니다. 따라서 \"have\"는 오류이며, 정답은 b입니다."
+      }
+    ]
+  },
+  {
+    "date": "2026-05-24T10:51:42",
+    "score": 1,
+    "total": 5,
+    "questions": [
+      {
+        "question": "다음 문장에서 문법적으로 올바른 것을 고르시오. If I had known about the meeting, I would have gone.",
+        "my_answer": "a",
+        "correct_answer": "a. had",
+        "is_correct": true,
+        "explanation": "가정법 과거완료 표현으로, 'If + 주어 + had + 과거분사, 주어 + would have + 과거분사' 구조입니다."
+      },
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 가장 적절한 것은? They ____ playing soccer when I arrived.",
+        "my_answer": "b",
+        "correct_answer": "a. were",
+        "is_correct": false,
+        "explanation": "과거 진행형을 나타낼 때 주어가 복수이면 'were'를 쓴다."
+      },
+      {
+        "question": "다음 문장에서 밑줄 친 부분이 문법적으로 올바른 것을 고르시오. They is going to the market.",
+        "my_answer": "c",
+        "correct_answer": "a. is",
+        "is_correct": false,
+        "explanation": "이 문장은 주어 \"They\"에 대한 동사 일치 문제입니다. \"They\"는 복수 주어이므로 \"are\"가 맞아야 합니다. 따라서 정답은 a입니다."
+      },
+      {
+        "question": "다음 문장을 올바른 순서로 배열하시오.",
+        "my_answer": "d",
+        "correct_answer": "b. went / he / to / the store",
+        "is_correct": false,
+        "explanation": "문장 구성의 올바른 순서는 주어 + 동사 + 목적어 순서이다."
+      },
+      {
+        "question": "다음 문장에서 빈칸에 들어갈 적절한 단어를 고르시오. She is good at _____ the piano.",
+        "my_answer": "d",
+        "correct_answer": "b. playing",
+        "is_correct": false,
+        "explanation": "'be good at' 뒤에는 동사 원형 또는 동명사가 올 수 있으며, 여기서는 동명사 'playing'이 적합합니다."
+      }
+    ]
+  }
+]
